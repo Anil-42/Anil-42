@@ -29,7 +29,7 @@
 
 | Project | Description | Tech |
 |--------|-------------|------|
-| [Banking Management System](https://github.com/Anil-42/BankingManagementSystem) | Core banking operations with OOP principles | Java |
+| [RAG-Evaluation-Optimization-System]([https://github.com/Anil-42/BankingManagementSystem](https://github.com/Anil-42/RAG-Evaluation-Optimization-System)) | Core banking operations with OOP principles | Java |
 | [Inventory & POS System](https://github.com/Anil-42/console-based-Inventory-POS-application) | Console-based inventory and billing system | Java |
 
 
