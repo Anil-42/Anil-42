@@ -29,7 +29,7 @@
 
 | Project | Description | Tech |
 |--------|-------------|------|
-| [RAG-Evaluation-Optimization-System]([https://github.com/Anil-42/BankingManagementSystem](https://github.com/Anil-42/RAG-Evaluation-Optimization-System)) | Core banking operations with OOP principles | Java |
+| [RAG Evaluation & Optimization System](https://github.com/Anil-42/RAG-Evaluation-Optimization-System) | Experimental RAG system for evaluating and optimizing retrieval strategies using hybrid retrieval, BM25, semantic search, reranking, and neighbor-aware context reconstruction. | Python, RAG, BM25, Vector Search, LLM |
 | [Inventory & POS System](https://github.com/Anil-42/console-based-Inventory-POS-application) | Console-based inventory and billing system | Java |
 
 
